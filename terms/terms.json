@@ -1,0 +1,836 @@
+{
+ "version": 1,
+ "updated_at": "2026-11-27T20:16:16+08:00",
+ "domain_enum": [
+  "general",
+  "mobile",
+  "delivery",
+  "medical",
+  "kink",
+  "place",
+  "it"
+ ],
+ "lang_format": "<src>>><dst>，如 \"zh>en\"",
+ "note": "place 域需折翼提供真实地名，本文件不含业务数据",
+ "terms": [
+  {
+   "id": "t0001",
+   "source": "血氧",
+   "target": "SpO2",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0002",
+   "source": "心率",
+   "target": "heart rate",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0003",
+   "source": "快充",
+   "target": "fast charging",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0004",
+   "source": "无线充电",
+   "target": "wireless charging",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0005",
+   "source": "屏幕刷新率",
+   "target": "refresh rate",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0006",
+   "source": "电池容量",
+   "target": "battery capacity",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0007",
+   "source": "像素",
+   "target": "pixel",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0008",
+   "source": "光圈",
+   "target": "aperture",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0009",
+   "source": "长焦",
+   "target": "telephoto",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0010",
+   "source": "广角",
+   "target": "ultra-wide",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0011",
+   "source": "防抖",
+   "target": "stabilization",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0012",
+   "source": "跑分",
+   "target": "benchmark",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0013",
+   "source": "散热",
+   "target": "cooling",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0014",
+   "source": "续航",
+   "target": "battery life",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0015",
+   "source": "分辨率",
+   "target": "resolution",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0016",
+   "source": "触控采样率",
+   "target": "touch sampling rate",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0017",
+   "source": "频闪",
+   "target": "flicker",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0018",
+   "source": "峰值亮度",
+   "target": "peak brightness",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0019",
+   "source": "色域",
+   "target": "color gamut",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0020",
+   "source": "调光",
+   "target": "dimming",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0021",
+   "source": "处理器",
+   "target": "chipset",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0022",
+   "source": "存储",
+   "target": "storage",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0023",
+   "source": "内存",
+   "target": "RAM",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0024",
+   "source": "视频录制",
+   "target": "video recording",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0025",
+   "source": "快门延迟",
+   "target": "shutter lag",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0026",
+   "source": "对焦",
+   "target": "autofocus",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0027",
+   "source": "变焦",
+   "target": "zoom",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0028",
+   "source": "双卡双待",
+   "target": "dual SIM",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0029",
+   "source": "信号",
+   "target": "signal",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0030",
+   "source": "发热",
+   "target": "heat",
+   "domain": "mobile",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0031",
+   "source": "毫安时",
+   "target": "mAh",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0032",
+   "source": "赫兹",
+   "target": "Hz",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0033",
+   "source": "纳米",
+   "target": "nm",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0034",
+   "source": "兆像素",
+   "target": "MP",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0035",
+   "source": "瓦",
+   "target": "W",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0036",
+   "source": "毫秒",
+   "target": "ms",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0037",
+   "source": "吉字节",
+   "target": "GB",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0038",
+   "source": "太字节",
+   "target": "TB",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0039",
+   "source": "毫瓦",
+   "target": "mW",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0040",
+   "source": "分贝",
+   "target": "dB",
+   "domain": "general",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0041",
+   "source": "取件码",
+   "target": "pickup code",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0042",
+   "source": "揽收",
+   "target": "pickup",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0043",
+   "source": "揽派",
+   "target": "pickup and delivery",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0044",
+   "source": "派送",
+   "target": "delivery",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0045",
+   "source": "派件",
+   "target": "out for delivery",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0046",
+   "source": "签收",
+   "target": "sign for delivery",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0047",
+   "source": "时效",
+   "target": "transit time",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0048",
+   "source": "路由",
+   "target": "routing",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0049",
+   "source": "面单",
+   "target": "waybill",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0050",
+   "source": "分拣",
+   "target": "sorting",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0051",
+   "source": "中转",
+   "target": "transfer",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0052",
+   "source": "中转场",
+   "target": "transfer hub",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0053",
+   "source": "驿站",
+   "target": "parcel station",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0054",
+   "source": "快递柜",
+   "target": "parcel locker",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0055",
+   "source": "退件",
+   "target": "return shipment",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0056",
+   "source": "保价",
+   "target": "declared value",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0057",
+   "source": "到付",
+   "target": "cash on delivery",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0058",
+   "source": "单号",
+   "target": "tracking number",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0059",
+   "source": "揽收率",
+   "target": "pickup rate",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0060",
+   "source": "超时",
+   "target": "overdue",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0061",
+   "source": "异常件",
+   "target": "exception parcel",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0062",
+   "source": "拦截",
+   "target": "intercept",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0063",
+   "source": "改址",
+   "target": "address change",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0064",
+   "source": "签收率",
+   "target": "delivery rate",
+   "domain": "delivery",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0065",
+   "source": "睡眠监测",
+   "target": "sleep tracking",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0066",
+   "source": "心电图",
+   "target": "ECG",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0067",
+   "source": "血压",
+   "target": "blood pressure",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0068",
+   "source": "血氧饱和度",
+   "target": "oxygen saturation",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0069",
+   "source": "体温",
+   "target": "body temperature",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0070",
+   "source": "计步",
+   "target": "step counting",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0071",
+   "source": "卡路里",
+   "target": "calories",
+   "domain": "medical",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0072",
+   "source": "打屁股",
+   "target": "spanking",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0073",
+   "source": "惩罚",
+   "target": "punishment",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0074",
+   "source": "管教",
+   "target": "discipline",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0075",
+   "source": "安全词",
+   "target": "safeword",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0076",
+   "source": "界限",
+   "target": "limits",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0077",
+   "source": "硬界限",
+   "target": "hard limit",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0078",
+   "source": "事后照顾",
+   "target": "aftercare",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0079",
+   "source": "主动方",
+   "target": "top",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0080",
+   "source": "被动方",
+   "target": "bottom",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0081",
+   "source": "双向",
+   "target": "switch",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0082",
+   "source": "捆绑",
+   "target": "bondage",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0083",
+   "source": "眼罩",
+   "target": "blindfold",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0084",
+   "source": "口塞",
+   "target": "gag",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0085",
+   "source": "热身",
+   "target": "warm-up",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0086",
+   "source": "复盘",
+   "target": "debrief",
+   "domain": "kink",
+   "lang": "zh>en",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0087",
+   "source": "spanking",
+   "target": "打屁股",
+   "domain": "general",
+   "lang": "en>zh",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0088",
+   "source": "safeword",
+   "target": "安全词",
+   "domain": "general",
+   "lang": "en>zh",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0089",
+   "source": "aftercare",
+   "target": "事后照顾",
+   "domain": "general",
+   "lang": "en>zh",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0090",
+   "source": "waybill",
+   "target": "面单",
+   "domain": "general",
+   "lang": "en>zh",
+   "weight": 1,
+   "deprecated": false
+  },
+  {
+   "id": "t0091",
+   "source": "tracking number",
+   "target": "单号",
+   "domain": "general",
+   "lang": "en>zh",
+   "weight": 1,
+   "deprecated": false
+  }
+ ]
+}
